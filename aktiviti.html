@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aktiviti Interaktif — Bijak Berperibahasa</title>
+<meta name="description" content="Kuiz pelbagai pilihan dan permainan padanan peribahasa Bahasa Melayu untuk murid Tahun 4.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">Langkau ke kandungan utama</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Navigasi utama">
+    <a href="index.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 48 48" role="img" aria-label="Logo Bijak Berperibahasa">
+        <rect width="48" height="48" rx="12" fill="#0f6d66"/>
+        <path d="M10 14c5-3 11-3 14 0v20c-3-3-9-3-14 0V14Z" fill="#ffffff"/>
+        <path d="M38 14c-5-3-11-3-14 0v20c3-3 9-3 14 0V14Z" fill="#ffffff"/>
+        <circle cx="36" cy="12" r="4" fill="#f4a825"/>
+      </svg>
+      <span class="brand-text">Bijak Berperibahasa<span>PERIBAHASA · TAHUN 4</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span></button>
+    <ul class="nav-menu">
+      <li><a href="index.html">Laman Utama</a></li>
+      <li><a href="kandungan.html">Kandungan Pembelajaran</a></li>
+      <li><a href="aktiviti.html">Aktiviti Interaktif</a></li>
+      <li><a href="rph-tpack.html">TPACK &amp; RPH</a></li>
+      <li><a href="rakan-pembelajaran.html">Rakan Pembelajaran</a></li>
+      <li><a href="kredit.html">Kredit</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Laman Utama</a> / Aktiviti Interaktif</div>
+    <h1>Aktiviti Interaktif</h1>
+    <p>Uji kefahaman anda tentang peribahasa melalui kuiz pelbagai pilihan dan permainan padanan. Aktiviti ini juga berfungsi sebagai penilaian formatif dalam aktiviti PdP.</p>
+  </div>
+</div>
+
+<main id="main-content">
+
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">Aktiviti 1</span>
+        <h2>Kuiz Peribahasa</h2>
+        <p>Pilih maksud yang tepat bagi setiap peribahasa yang dipaparkan. Terdapat 8 soalan secara rawak.</p>
+      </div>
+
+      <div class="quiz-panel" id="quiz-panel">
+        <div class="quiz-progress-track"><div class="quiz-progress-fill" id="quiz-progress-fill"></div></div>
+        <div class="quiz-meta"><span>Soalan <span id="quiz-current">1</span> / <span id="quiz-total">8</span></span><span>Kuiz Pelbagai Pilihan</span></div>
+
+        <div id="quiz-body">
+          <div class="quiz-question" id="quiz-question">Memuatkan soalan...</div>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-feedback" id="quiz-feedback"></div>
+          <div class="quiz-actions">
+            <button class="btn btn-primary" id="quiz-next-btn" disabled>Soalan Seterusnya</button>
+          </div>
+        </div>
+
+        <div id="quiz-result" class="quiz-result" style="display:none;">
+          <div class="score-big" id="quiz-score-big">0 / 8</div>
+          <p id="quiz-score-msg" style="color:var(--color-text-muted);margin-bottom:20px;"></p>
+          <button class="btn btn-accent" id="quiz-restart-btn">Cuba Lagi</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">Aktiviti 2</span>
+        <h2>Permainan Padanan</h2>
+        <p>Klik satu peribahasa di sebelah kiri, kemudian klik maksud yang sepadan di sebelah kanan.</p>
+      </div>
+
+      <p class="match-status" id="match-status">Memuatkan permainan...</p>
+
+      <div class="match-wrap" id="match-wrap">
+        <div class="match-col">
+          <h4>Peribahasa</h4>
+          <div id="match-col-peribahasa"></div>
+        </div>
+        <div class="match-col">
+          <h4>Maksud</h4>
+          <div id="match-col-maksud"></div>
+        </div>
+      </div>
+
+      <div style="text-align:center;">
+        <button class="btn btn-primary" id="match-reset-btn">Jana Semula Permainan</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="notice notice-info">
+        <strong>Untuk Guru:</strong> Aktiviti ini boleh digunakan sebagai penilaian kendiri semasa Aktiviti Utama dalam sesi PdP. Skor kuiz dan status permainan padanan dipaparkan secara automatik sebagai maklum balas segera kepada murid. Lihat kaedah pentaksiran penuh di halaman <a href="rph-tpack.html">TPACK &amp; RPH</a>.
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Bijak Berperibahasa</h4>
+        <p style="max-width:32ch;font-size:0.88rem;">Laman pembelajaran digital Peribahasa Bahasa Melayu untuk murid Tahun 4.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="kandungan.html">Kandungan Pembelajaran</a></li>
+          <li><a href="aktiviti.html">Aktiviti Interaktif</a></li>
+          <li><a href="rph-tpack.html">TPACK &amp; RPH</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lain-lain</h4>
+        <ul>
+          <li><a href="rakan-pembelajaran.html">Rakan Pembelajaran</a></li>
+          <li><a href="kredit.html">Kredit &amp; Sumber</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> Bijak Berperibahasa — Dihasilkan untuk Tugasan 2 (Projek), Kursus Bahasa Melayu.
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="aktiviti.js"></script>
+</body>
+</html>
